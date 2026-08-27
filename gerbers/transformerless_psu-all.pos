@@ -1,0 +1,24 @@
+### Footprint positions - created on 2026-08-24T21:32:08 ###
+### Printed by KiCad version 10.0.3
+## Unit = mm, Angle = deg.
+## Side : All
+# Ref     Val                   Package                                                             PosX       PosY       Rot  Side
+C1        0.1uF                 C_Disc_D4.7mm_W2.5mm_P5.00mm                                     76.3300   -96.3000   90.0000  top
+C2        1000uF                CP_Radial_D10.0mm_P5.00mm                                        81.5100   -86.7200   90.0000  top
+C3        470uF                 CP_Radial_D10.0mm_P3.80mm                                       102.8900   -83.9300   90.0000  top
+C4        2.2uF                 C_Rect_L18.0mm_W6.0mm_P15.00mm_FKS3_FKP3                         68.6500   -73.3700    0.0000  top
+D1        1N4007                D_DO-41_SOD81_P10.16mm_Horizontal                                68.1000   -89.5300   90.0000  top
+D2        1N4007                D_DO-41_SOD81_P10.16mm_Horizontal                                72.7800   -79.3700  -90.0000  top
+D3        1N4007                D_DO-41_SOD81_P10.16mm_Horizontal                                67.8000   -92.7300  -90.0000  top
+D4        1N4007                D_DO-41_SOD81_P10.16mm_Horizontal                                72.7700  -102.8300   90.0000  top
+D5        D_Zener               D_A-405_P7.62mm_Horizontal                                       89.9500   -81.1500  -90.0000  top
+D6        D_Zener               D_A-405_P7.62mm_Horizontal                                       94.8000   -81.1800  -90.0000  top
+D7        LED                   LED_D5.0mm                                                       83.1300   -99.1000   90.0000  top
+J1        Screw_Terminal_01x02  TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal    59.3225   -91.3350   90.0000  top
+J2        Screw_Terminal_01x02  TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal   103.1075   -91.3550  -90.0000  top
+R1        20k                   R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal                 90.1000   -91.9200  -90.0000  top
+R2        20k                   R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal                 94.6800   -91.9500  -90.0000  top
+R3        1M                    R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal                 63.6700   -81.0300   90.0000  top
+R4        2.2k                  R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal                 79.4700   -92.7600    0.0000  top
+U1        LM7805_TO220          TO-220-3_Vertical                                                89.2500   -76.2500    0.0000  top
+## End
